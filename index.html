@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="google-site-verification" content="A1XIizlhzX7GeJhR1eiOCXMwjuRShSF32pvXl4gz_pk" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claiming a Google Knowledge Panel | StatusIndex</title>
+  <meta name="description" content="A practical guide to claiming a Google Knowledge Panel, completing verification, correcting entity information, and resolving common access issues." />
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --text: #172033;
+      --muted: #5f6b7a;
+      --line: #e7eaf0;
+      --accent: #2457ff;
+      --accent-dark: #173fc5;
+      --soft: #eef3ff;
+      --shadow: 0 18px 50px rgba(23, 32, 51, 0.08);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(36, 87, 255, 0.10), transparent 30%),
+        linear-gradient(180deg, #fbfcff 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.72;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    a:hover {
+      color: var(--accent-dark);
+      text-decoration: underline;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 84px 0 54px;
+    }
+
+    .hero-card {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #111827 0%, #1e2a44 60%, #243b76 100%);
+      color: white;
+      border-radius: 30px;
+      padding: 54px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      right: -100px;
+      top: -100px;
+      background: rgba(255,255,255,0.07);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.83rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 800;
+      color: #cbd7ff;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      max-width: 830px;
+      font-size: clamp(2.35rem, 5vw, 4.6rem);
+      line-height: 1.02;
+      letter-spacing: -0.045em;
+    }
+
+    .hero p {
+      max-width: 820px;
+      margin: 0;
+      font-size: 1.08rem;
+      color: #e5eaff;
+    }
+
+    .summary {
+      margin-top: -18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .summary-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+      padding: 30px 34px;
+    }
+
+    .summary-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 280px;
+      gap: 42px;
+      padding: 54px 0 84px;
+      align-items: start;
+    }
+
+    article {
+      min-width: 0;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 32px 34px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(23, 32, 51, 0.045);
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: clamp(1.45rem, 2.5vw, 2rem);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: #2f3a4f;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ol, ul {
+      margin: 18px 0 0;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 10px;
+      color: #2f3a4f;
+    }
+
+    .faq p strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    aside {
+      position: sticky;
+      top: 24px;
+    }
+
+    .toc {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 10px 28px rgba(23, 32, 51, 0.05);
+    }
+
+    .toc h3 {
+      margin: 0 0 14px;
+      font-size: 0.95rem;
+    }
+
+    .toc a {
+      display: block;
+      padding: 8px 0;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--muted);
+      border-bottom: 1px solid #f0f2f6;
+    }
+
+    .toc a:last-child { border-bottom: 0; }
+    .toc a:hover { color: var(--accent); text-decoration: none; }
+
+    .callout {
+      border-left: 4px solid var(--accent);
+      background: var(--soft);
+      padding: 18px 20px;
+      border-radius: 12px;
+      margin-top: 18px;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, #eef3ff, #f8faff);
+      border: 1px solid #dce5ff;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 42px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      aside { display: none; }
+      .hero-card { padding: 38px 28px; }
+      section { padding: 26px 24px; }
+      .summary-card { padding: 26px 24px; }
+    }
+
+    @media (max-width: 560px) {
+      .hero { padding-top: 30px; }
+      .hero-card { border-radius: 22px; }
+      .layout { padding-top: 34px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-card">
+        <div class="eyebrow">Entity Verification Guide</div>
+        <h1>Claiming a Google Knowledge Panel</h1>
+        <p>A practical guide to verification, access, entity cleanup, and the common problems that can stop a claim from moving forward.</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary">
+    <div class="wrap">
+      <div class="summary-card">
+        <div class="summary-label">Quick answer</div>
+        <p>Claiming Google Knowledge Panel access starts with finding the right panel, proving you represent the person, brand, or organization, and completing Google’s verification steps. A successful claim lets a representative suggest updates, but it does not give full control over what Google shows. Use official accounts and websites, and fix conflicting identity signals before asking Google to trust the claim. This guide explains the process, common roadblocks, and cleanup.</p>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap layout">
+    <article>
+      <section id="meaning">
+        <h2>Claiming a Google Knowledge Panel: What It Means and What It Does Not Give You</h2>
+        <p>A <a href="https://statusindex.com/" target="_blank" rel="noopener noreferrer">Google Knowledge Panel</a> is Google’s summary of an entity it recognizes. It might be a person, company, organization, place, or product. The panel can show a name, image, website, social profiles, description, and other facts.</p>
+        <p>Claiming the panel does not mean you own it. Google still decides which facts appear and which sources it trusts. A verified representative can suggest changes and help Google connect official sources to the entity, but Google may reject a request.</p>
+        <p>Think of a claim as identity verification, not access to a profile editor. Your job is to prove who you are and make the entity’s public information clear.</p>
+        <p>This article is for founders, public figures, organizations, and teams that already see a Knowledge Panel. It covers practical steps, checks worth doing first, and common cleanup issues.</p>
+      </section>
+
+      <section id="who-can-claim">
+        <h2>Who Can Claim a Google Knowledge Panel in the United States, and When Is It Worth Doing?</h2>
+        <p>Google generally expects the claimant to be the person shown in the panel or an authorized representative of that person, brand, or organization. That can include an owner, employee, agency partner, or other authorized person.</p>
+        <p>A claim makes sense when the panel already exists and you need a verified way to suggest corrections. It can help when Google shows outdated links, images, social accounts, or mixed entity information.</p>
+        <p>Before starting, decide who should hold verified access. Use a Google account the organization can control long term, not a temporary contractor account. That reduces problems when staff or agencies change.</p>
+      </section>
+
+      <section id="business-profile">
+        <h2>Google Knowledge Panel vs. Google Business Profile: Know Which Google Property You Are Managing</h2>
+        <p>These Google products often get mixed up, but they solve different problems.</p>
+        <p>A Google Business Profile manages how an eligible local business appears in Maps and local search. It can include hours, phone numbers, reviews, services, photos, and directions.</p>
+        <p>A Knowledge Panel represents an entity in Google’s knowledge systems. It may appear for a company, author, musician, public figure, software product, or organization without a storefront.</p>
+        <p>Look at the information shown. Reviews, opening hours, directions, and Maps actions usually point to a Business Profile. An entity summary with facts, official links, and a claim option usually points to a Knowledge Panel.</p>
+        <p>Do not use one product’s support process to fix the other. It can send you down the wrong path.</p>
+      </section>
+
+      <section id="confirm-panel">
+        <h2>Before You Start: Confirm the Knowledge Panel Exists and Represents the Right Person, Brand, or Business</h2>
+        <p>Search the exact entity name first. Then add a clear qualifier such as the official website, profession, product, or industry. Confirm that the panel belongs to the right entity before you act.</p>
+        <p>Check the name, image, website, description, social links, founding details, and connected people or organizations. One wrong field does not mean the whole panel is wrong. Several mismatched fields can point to entity confusion.</p>
+        <p>Pay close attention to shared names and acronyms. A company and founder may share similar names or acronyms. A rebrand may leave the old name on older pages.</p>
+        <p>Check your official sources too. The homepage, about page, contact page, and social profiles should use consistent naming. Major conflicts can make verification harder to interpret.</p>
+      </section>
+
+      <section id="steps">
+        <h2>How to Claim Your Google Knowledge Panel Step by Step in Google Search</h2>
+        <p>Google can change interface wording, but the basic workflow is simple. Start from the panel and follow the verification path shown.</p>
+        <ol>
+          <li>Sign in to the Google account you want to use for verified access.</li>
+          <li>Search for the entity and open the correct Knowledge Panel.</li>
+          <li>Look for the option to claim the panel or manage the entity.</li>
+          <li>Review who Google says can verify the claim.</li>
+          <li>Choose a verification method tied to an official property.</li>
+          <li>Complete the account, sign-in, or ownership check Google requests.</li>
+          <li>Return to Search and check whether verified access appears.</li>
+          <li>If Google asks for more proof, provide information that links you to the entity.</li>
+        </ol>
+        <div class="callout">Confirm the panel is the right one before sending anything. Correct entity matching matters.</div>
+      </section>
+
+      <section id="verification">
+        <h2>Google Knowledge Panel Verification: Google Accounts, Official Profiles, and Proof of Representation</h2>
+        <p>Verification works best when the digital trail is easy to follow. Google may use official online properties or other methods to confirm that the claimant represents the entity.</p>
+        <p>Before you begin, check these basics:</p>
+        <ul>
+          <li>Use an account the person or organization controls long term.</li>
+          <li>Make sure the official website clearly names the person, company, or organization.</li>
+          <li>Link to genuine official social profiles when appropriate.</li>
+          <li>Keep names, logos, profile images, and brand wording consistent across key properties.</li>
+          <li>Do not present fan pages, reseller pages, or unrelated profiles as proof.</li>
+        </ul>
+        <p>Think of verification as a chain. The account, website, profile, and entity name should connect without making a reviewer or system guess.</p>
+        <p>A website footer may use a legal company name while the panel uses a public brand name. That is not automatically a problem, but the relationship should be clear on the site.</p>
+      </section>
+
+      <section id="missing-claim-option">
+        <h2>What to Do When the “Claim This Knowledge Panel” Option Does Not Appear</h2>
+        <p>First, make sure you are signed in. Search again using the exact entity name and compare desktop and mobile results. Google can present controls differently by query, account, device, or entity type.</p>
+        <p>If the claim option still does not appear, do not assume the panel is broken. The panel may use another verification route, Google may lack confidence in the entity, or another representative may already have access.</p>
+        <p>Check whether the panel offers a feedback option. That route can support factual corrections.</p>
+        <p>Then review the official web presence. A thin site, missing about page, abandoned social accounts, conflicting names, or unclear ownership can make identity harder to verify. Fixing those gaps may help more than repeating the same search.</p>
+      </section>
+
+      <section id="after-claim">
+        <h2>What Can You Change After Claiming a Knowledge Panel, and What Does Google Still Control?</h2>
+        <p>Verified access gives you a stronger way to suggest changes. It does not turn the panel into a page you can freely edit.</p>
+        <p>You may be able to suggest corrections to facts, images, links, or other details, depending on what Google shows. Google reviews suggestions and decides whether they match reliable information.</p>
+        <p>You also cannot treat the panel like ad copy. Replacing a neutral description with a sales pitch does not fit the feature’s purpose. The same applies to unsupported claims.</p>
+        <p>Keep requests narrow. If one link is wrong, correct that link. If an image is outdated, focus on the image. If several facts are wrong for different reasons, handle them separately instead of sending one vague request.</p>
+      </section>
+
+      <section id="correct-info">
+        <h2>How to Correct Wrong or Outdated Knowledge Panel Information Without Creating Entity Confusion</h2>
+        <p>Start with the source of the error, not only the visible panel. If the wrong name appears across directories, bios, social profiles, and partner websites, changing one Google field may not solve the problem.</p>
+        <p>Create a simple source map. List the official website, key profiles, major reference pages, press pages, founder pages, and other public sources that describe the entity. Mark which ones use old, wrong, or conflicting information.</p>
+        <p>Fix sources you control first. Update the about page, organization name, logo, executive details, and official profile links where needed. Do not rewrite everything just to make pages look identical. Consistency should come from accurate facts.</p>
+        <p>For sources you do not control, request corrections only when the information is truly wrong. A clean entity footprint gives future panel suggestions stronger support.</p>
+      </section>
+
+      <section id="rejections">
+        <h2>Why Knowledge Panel Claims Get Delayed or Rejected: Identity, Website, and Entity Consistency Problems</h2>
+        <p>Most claim problems come back to one question: can Google confidently connect the claimant, the official properties, and the entity?</p>
+        <p>Weak identity signals make that harder. Examples include several brand names with no explained relationship, a website with no clear ownership details, social accounts linking to different domains, or a recent brand change that older sources still use.</p>
+        <p>Another mistake is using repeated verification attempts to solve an entity problem. If Google has mixed two people or companies together, another claim may not fix the data conflict.</p>
+        <p>A structured review helps. <a href="https://statusindex.com/" target="_blank" rel="noopener noreferrer">StatusIndex</a> can examine the panel, official properties, and public entity signals as one system instead of treating each wrong field separately.</p>
+        <p>Keep records of changes. Save old and new URLs, dates of major updates, and screenshots of important corrections.</p>
+      </section>
+
+      <section id="faq" class="faq">
+        <h2>FAQ: How Do You Claim Your Knowledge Panel Step by Step, Can You Apply for or Create One, and How Do You Get Access if It Is Already Claimed?</h2>
+        <p><strong>How do you claim your Knowledge Panel step by step?</strong>Sign in to the right Google account, search for the entity, open the correct panel, choose the claim or verification option, and complete the method Google offers. After verification, use the available controls to suggest factual updates.</p>
+        <p><strong>Can you apply for a Google Knowledge Panel?</strong>Not like a directory listing. Google creates Knowledge Panels when its systems recognize an entity and have enough information to summarize it. You can improve clear, reliable entity information, but you cannot force a panel to appear.</p>
+        <p><strong>Can you create your own Google Knowledge Panel?</strong>No. You can build a strong official web presence and make entity information easier to understand, but Google controls whether a panel appears.</p>
+        <p><strong>What if the Knowledge Panel is already claimed?</strong>Check who inside the organization may have access. If you cannot identify the account, use the support or verification options Google provides. Do not create fake profiles or conflicting accounts to work around access.</p>
+        <p><strong>How long does a Knowledge Panel claim take?</strong>There is no fixed time for every case. Timing depends on the entity, verification method, account, and whether Google needs more proof.</p>
+      </section>
+
+      <section id="help" class="cta">
+        <h2>When DIY Stops Making Sense: How StatusIndex Can Help With Knowledge Panel Verification and Entity Cleanup</h2>
+        <p>DIY works when the panel is correct, the claim option appears, and official properties line up cleanly. It becomes less efficient when the panel mixes entities, old names return, official links conflict, or access appears tied to an unknown account.</p>
+        <p>At that point, the issue is entity cleanup. You need to trace which sources Google may be reading, separate conflicting identities, correct sources you control, and document relationships between names, websites, people, and organizations.</p>
+        <p>A focused audit can show what to fix first, what to leave alone, and which changes need stronger proof. If the problem is bigger than a single verification step, get help before repeated edits create more conflicting signals.</p>
+      </section>
+    </article>
+
+    <aside>
+      <nav class="toc" aria-label="Table of contents">
+        <h3>On this page</h3>
+        <a href="#meaning">What claiming means</a>
+        <a href="#who-can-claim">Who can claim</a>
+        <a href="#business-profile">Panel vs. Business Profile</a>
+        <a href="#confirm-panel">Confirm the entity</a>
+        <a href="#steps">Claiming steps</a>
+        <a href="#verification">Verification</a>
+        <a href="#missing-claim-option">Missing claim option</a>
+        <a href="#after-claim">What you can change</a>
+        <a href="#correct-info">Correct bad information</a>
+        <a href="#rejections">Delays and rejections</a>
+        <a href="#faq">FAQ</a>
+        <a href="#help">When to get help</a>
+      </nav>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Informational content for entity verification and Knowledge Panel management.</p>
+    </div>
+  </footer>
+</body>
+</html>
